@@ -17,7 +17,7 @@
   Página de links para la bio de Instagram (pedido de Nahuel, 7/12/2026).
   Se ve en: https://ndelreal42.github.io/links/ (copia de public/links.html del repo Colon360, con links absolutos)
   Para cambiar un link o el número, editar acá y volver a subir la web.
-  Cuando la app salga en la App Store: cambiar el botón gris por el link real (ver "APP STORE" abajo).
+  App Store: publicada el 8/12/2026 (botón negro "Descargala en iPhone").
 -->
 <style>
   *{box-sizing:border-box;margin:0}
@@ -42,6 +42,8 @@
   .web .ico{background:#fff}
   .wa{background:#25D366;color:#073b1c;box-shadow:0 6px 0 #1AA34F}
   .wa .ico{background:rgba(255,255,255,.4)}
+  .ios{background:#111;color:#fff;box-shadow:0 6px 0 #000}
+  .ios .ico{background:rgba(255,255,255,.16)}
   .apple{background:#EEF0F2;color:#8A939B;border:2px dashed #CDD3D8;cursor:default}
   .apple .ico{background:#fff;color:#8A939B}
   .apple .pronto{margin-left:auto;font-size:11.5px;font-weight:800;background:#8A939B;color:#fff;padding:5px 10px;border-radius:30px;white-space:nowrap}
@@ -62,7 +64,12 @@
   <div class="tarjeta">
     <!-- GOOGLE PLAY -->
     <a class="btn play" href="https://play.google.com/store/apps/details?id=ar.com.colon360.app" target="_blank" rel="noopener">
-      <span class="ico">▶️</span><span>Descargá la app<small>Gratis en Google Play (Android)</small></span><span class="fl">›</span>
+      <span class="ico">▶️</span><span>Descargala en Android<small>Gratis en Google Play</small></span><span class="fl">›</span>
+    </a>
+
+    <!-- APP STORE (publicada el 8/12/2026) -->
+    <a class="btn ios" href="https://apps.apple.com/app/id6841474402" target="_blank" rel="noopener">
+      <span class="ico"><svg width="22" height="26" viewBox="0 0 17 20" aria-hidden="true"><path fill="#fff" d="M14.1 10.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM11.6 3c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg></span><span>Descargala en iPhone<small>Gratis en la App Store</small></span><span class="fl">›</span>
     </a>
 
     <!-- SUMATE -->
@@ -72,14 +79,9 @@
 
     <!-- WEB (sirve también para iPhone mientras tanto) -->
     <a class="btn web" href="https://colon360-web.pages.dev/" target="_blank" rel="noopener">
-      <span class="ico">🌐</span><span>Usala desde el navegador<small>Sin descargar nada, también en iPhone</small></span><span class="fl">›</span>
+      <span class="ico">🌐</span><span>Usala desde el navegador<small>Sin descargar nada, desde la compu o el celu</small></span><span class="fl">›</span>
     </a>
 
-    <!-- APP STORE: cuando esté publicada, reemplazar este bloque por:
-         <a class="btn play" href="LINK-DE-LA-APP-STORE" target="_blank" rel="noopener"><span class="ico"></span><span>Descargala en iPhone<small>Gratis en la App Store</small></span><span class="fl">›</span></a> -->
-    <div class="btn apple" role="note" aria-label="App Store, muy pronto">
-      <span class="ico"><svg width="22" height="26" viewBox="0 0 17 20" aria-hidden="true"><path fill="#8A939B" d="M14.1 10.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM11.6 3c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg></span><span>App Store<small>Para iPhone</small></span><span class="pronto">MUY PRONTO</span>
-    </div>
 
     <div class="sep" aria-hidden="true"></div>
 
